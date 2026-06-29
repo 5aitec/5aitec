@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "5aitec",
+    siteName: "Saitec",
     title: homeContent.document.title,
     description: homeContent.document.description,
     url: homeContent.document.canonical,
