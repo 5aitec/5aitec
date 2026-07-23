@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     description: homeContent.document.description,
     url: homeContent.document.canonical,
     // Placeholder share image — swap for a purpose-built 1200×630 5aitec card.
-    images: [{ url: "/textures/brand-logos/5aitec-03-vector.png" }],
+    images: [{ url: "/textures/brand-logos/og-image.png" }],
   },
   twitter: {
     card: "summary_large_image",
     title: homeContent.document.title,
     description: homeContent.document.description,
-    images: ["/textures/brand-logos/5aitec-03-vector.png"],
+    images: ["/textures/brand-logos/og-image.png"],
   },
 };
 
